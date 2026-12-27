@@ -76,6 +76,9 @@ Přehled zámků: `git lfs locks`
 ## Kdo co dělá
 | Oblast | Kdo |
 |---|---|
-| | |
+| Suroviny (postavy, vozítka, textury, zvuky), složka `art/` | Marco |
+| Hra v Unrealu (level, jízda, kód), složky `Source/`, `Content/`, `Config/` | Nick |
+
+Postup krok po kroku: [plán prvního prototypu](design/navrhy/plan-prototypu.md).
 
 Herní studio agentů: [Claude Code Game Studios](https://github.com/Donchitos/Claude-Code-Game-Studios), licence MIT v `.claude/LICENSE-CCGS`.
