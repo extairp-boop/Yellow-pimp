@@ -5,7 +5,7 @@ Pracovní název, klidně přejmenujte.
 ## Co nainstalovat (oba)
 1. Git pro Windows (obsahuje Git Bash a Git LFS)
 2. Python 3
-3. Epic Games Launcher a Unreal Engine 5.8 (oba stejnou verzi)
+3. Epic Games Launcher a Unreal Engine 5.9 (oba stejnou verzi)
 4. Visual Studio s vývojem her v C++ (verze podle [požadavků Epicu](https://dev.epicgames.com/documentation/unreal-engine/hardware-and-software-specifications-for-unreal-engine))
 5. Claude Code, každý se svým účtem
 
@@ -42,7 +42,7 @@ git config user.email "tvuj@email"
 ## Založení hry (udělá jeden, po instalaci Unrealu)
 1. V Unrealu vytvoř nový **C++** projekt jinde (dočasně), šablonu podle žánru.
 2. Zkopíruj sem do kořene `.uproject` a složky `Source`, `Content`, `Config`.
-3. Otevři Claude Code v této složce a spusť `/setup-engine unreal 5.8`.
+3. Otevři Claude Code v této složce a spusť `/setup-engine unreal 5.9`.
 4. Commit a push.
 
 ## Každodenní postup
