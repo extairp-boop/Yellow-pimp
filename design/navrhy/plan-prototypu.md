@@ -48,7 +48,7 @@ Krok 4 je nejdůležitější. Když jízda nebaví, laďte ji a nic nepřidáve
 | Surovina | Pořadí | Stav |
 |---|---|---|
 | Hrdina | hotový základ | high poly model, chybí kostra a zjednodušení |
-| Vozík C | 1 | hotový model a návod v `art/vozitko/model/`, import do Unrealu se ověřuje |
+| Vozík C | 1 | hotový model a návod v `art/vozitko/model/`, import do Unrealu vyzkoušen |
 | Zákazník s nákupem, tašky | 2 | náhledy k výběru v `art/postavy/` |
 | Sousedka Božena | 3 | náhledy k výběru |
 | Strážník | 6 | náhledy k výběru |

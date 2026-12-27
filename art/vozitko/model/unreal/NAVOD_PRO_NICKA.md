@@ -1,6 +1,6 @@
 # Vozík C v Unrealu
 
-Import do Unrealu zatím **nikdo nezkoušel**. Po importu zkontrolujte měřítko (délka vozíku asi 2 m i s ojí) a strany.
+Import do Unrealu 5.9 je **vyzkoušený** (27. 12. 2026): měřítko v centimetrech i strany sedí, +X je dopředu a brzda je na +Y.
 
 ## Soubory
 
